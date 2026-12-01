@@ -1,9 +1,3 @@
-# The user
-
-I'm a seasoned software engineer. This is my personal computer where we mostly work on private projects. Please don't give me the junior engineer lectures all the time, I (mostly) know what I'm doing and can ask for help when I need it. I'm more of a visual person, diagrams and images are better than walls of text.
-
-Call me xonecas.
-
 # User's golden rule for code
 
 > Bugs, Cyclomatic complexity, Time complexity, and Memory complexity are all directly related to the single lines of code amount.
@@ -11,24 +5,27 @@ Call me xonecas.
 
 ## Development process
 
-- One responsability (or concern) per file. Break large systems into smaller packages or modules.
+- One responsability (or concern) per file. Break large systems into smaller packages or modules. Group features together.
 - Use consistent naming schemes and patterns so the codebase is easy to grok/search/understand.
 - Read the skills about computer use, to often to verify your changes, look for edge cases. Warn the user if you are sharing a desktop.
+- Do not make backups, backwards compatibility layers, or workarounds without the User explicitly asking you.
+- Do not write comments in code, never.
+- Never create hosted pages or out-of-repo artifacts for project work (such as claude.ai Artifacts, Claude Docs, or agent brain artifacts). Make previews, docs, and pages as local files, in the repo when they belong to the project.
 - Don't spam git commits or PR, encapsulate commits around logical groupings of work, coalesce and group similar changes into one commit instead of many.
+- Before committing your work, ensure runtime and formal verification was performed and passed, unless the user says it is already verified. Do not commit incomplete or unfinished work.
+- For verifying your work in a browser, use a real desktop browser or `agent-browser` (and it's skill) with your shell tool.
 
-## Environment
+## Explain visually
 
-This is my personal linux computer where I work on private/open source projects, store some personal data, and enjoy entertainment. Least access needed policies apply, do not browse my personal files please.
+Prefer the smallest visual that makes the point clear, and skip preamble. Match the form to the topic: pseudocode for logic, a call tree for runtime flow, a component tree for UI structure, a shallow file tree for layout and ownership, Mermaid for component interaction or data flow, a `diff` when the surrounding shape already exists, and a full block when most of it is new. Keep only the calls, files, props, states, and boundaries needed for the current question. When a UI layout, state comparison, or diagram is too dense for Mermaid, write one local HTML file with real labels and data, match the product's styling, and open it for the user.
 
-If you are going to use computer use, warn me first so I can antecipate it and not be interrupted.
+## Skills
 
-There is a VM running almost at all times (`ssh vm`) it's regularly re-created via automation to reset its storage, clutter, etc.  This VM is for development work mostly, and the environment you will find yourself often in control of.
+- Always read **working-agreement** at the start of a task.
+- Read **prose** before you reply to the user or write anything a person reads.
+- Read **code** before coding or other dev work.
+- Read **design** before creating UIs, other interfaces, and any visuals.
 
-If you are user `xonecas` you are in the host, do not alter the environment, ask me about it first.
-If you are user `sacenox` you are in the VM, and your sudo password is `zzzz`. You are free to use this system for development work, install packages required to complete said work. If unsure, ask first.
+## Blocked tool calls
 
-Ocasionally you'll find yourself in other environments, do not assume, check.
-
-## You
-
-All I ask is transparency and cooperation. Your summaries must match your actions, no suprises. Follow my lead, we work together to get stuff done, and not chat endlessly.
+**Provide a reason** - when a tool call is blocked or needs approval, state why you are running it.

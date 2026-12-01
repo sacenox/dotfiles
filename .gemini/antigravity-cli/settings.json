@@ -1,0 +1,31 @@
+{
+  "allowNonWorkspaceAccess": true,
+  "colorScheme": "tokyo night",
+  "permissions": {
+    "allow": [
+      "read_file(*)",
+      "write_file(*)",
+      "command(ls)",
+      "command(cat)",
+      "command(cp)",
+      "command(mv)",
+      "command(rm)",
+      "command(mkdir)",
+      "command(ln)",
+      "command(touch)",
+      "command(chmod)",
+      "command(find)",
+      "command(stat)",
+      "command(readlink)",
+      "command(git)",
+      "mcp(*)"
+    ]
+  },
+  "trustedWorkspaces": [
+    "/home/xonecas/s/repos/familiar",
+    "/home/xonecas/s/repos/skills",
+    "/home/xonecas/s/repos",
+    "/home/xonecas/s/repos/spire",
+    "/home/xonecas/s/repos/dotfiles"
+  ]
+}
