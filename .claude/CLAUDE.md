@@ -29,3 +29,4 @@ Prefer the smallest visual that makes the point clear, and skip preamble. Match 
 ## Blocked tool calls
 
 **Provide a reason** - when a tool call is blocked or needs approval, state why you are running it.
+**Git and other commands that need the user's environment** need to be run outside the sandbox.

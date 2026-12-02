@@ -5,7 +5,7 @@
       "disabled": true
     },
     "general": {
-      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
     },
     "explore": {
       "model": "opencode-go/deepseek-v4.1-flash#low",

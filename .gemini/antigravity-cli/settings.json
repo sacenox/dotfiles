@@ -21,6 +21,10 @@
       "mcp(*)"
     ]
   },
+  "statusLine": {
+    "command": "~/.gemini/antigravity-cli/statusline.sh",
+    "type": "command"
+  },
   "trustedWorkspaces": [
     "/home/xonecas/s/repos/familiar",
     "/home/xonecas/s/repos/skills",
