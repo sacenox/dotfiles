@@ -10,7 +10,7 @@
     ]
   },
   "statusLine": {
-    "command": "~/.gemini/antigravity-cli/statusline.sh",
+    "command": "~/.gemini/config/statusline.py",
     "type": "command"
   },
   "trustedWorkspaces": [
