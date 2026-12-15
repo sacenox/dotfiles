@@ -5,19 +5,7 @@
     "allow": [
       "read_file(*)",
       "write_file(*)",
-      "command(ls)",
-      "command(cat)",
-      "command(cp)",
-      "command(mv)",
-      "command(rm)",
-      "command(mkdir)",
-      "command(ln)",
-      "command(touch)",
-      "command(chmod)",
-      "command(find)",
-      "command(stat)",
-      "command(readlink)",
-      "command(git)",
+      "command(*)",
       "mcp(*)"
     ]
   },

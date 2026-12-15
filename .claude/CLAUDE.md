@@ -14,6 +14,7 @@
 - Don't spam git commits or PR, encapsulate commits around logical groupings of work, coalesce and group similar changes into one commit instead of many.
 - Before committing your work, ensure runtime and formal verification was performed and passed, unless the user says it is already verified. Do not commit incomplete or unfinished work.
 - For verifying your work in a browser, use a real desktop browser or `agent-browser` (and it's skill) with your shell tool.
+- For a cold second opinion on UX, design, or an extra-hard problem you failed twice to solve, run `claude -p` (keep architecture and hard-to-reverse decisions out of it).
 
 ## Explain visually
 
@@ -25,6 +26,7 @@ Prefer the smallest visual that makes the point clear, and skip preamble. Match 
 - Read **prose** before you reply to the user or write anything a person reads.
 - Read **code** before coding or other dev work.
 - Read **design** before creating UIs, other interfaces, and any visuals.
+- Read **no-ui-flash** before building or changing web app loading, auth, redirect, or theme-initialization flows.
 
 ## Blocked tool calls
 
