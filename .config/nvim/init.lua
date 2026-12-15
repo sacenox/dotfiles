@@ -18,16 +18,15 @@ vim.opt.rtp:prepend(lazypath)
 -- Setup lazy.nvim
 require("lazy").setup({
   spec = {
-    -- Theme
     {
-      "kungfusheep/mfd.nvim",
+      "wtfox/jellybeans.nvim",
       lazy = false,
       priority = 1000,
+      opts = {},
       config = function()
-        vim.cmd.colorscheme('mfd-flir-rh')
+        vim.cmd[[colorscheme jellybeans]] -- vibrant dark (default)
       end
     },
-
     -- Git signs
     {
       "lewis6991/gitsigns.nvim",
